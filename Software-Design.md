@@ -3,8 +3,8 @@
 * Skinning system
 * Configuration
 * Components
-..* Reels Component
-..* HUD Component
+  * Reels Component
+  * HUD Component
 * Model / Data
 * Math and Evaluation
 * Unit Tests
