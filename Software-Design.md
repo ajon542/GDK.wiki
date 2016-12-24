@@ -3,6 +3,7 @@
 * Skinning system
 * Configuration
 * Components
+  * Slot Component
   * Reels Component
   * HUD Component
 * Model / Data
