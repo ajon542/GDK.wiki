@@ -1,6 +1,6 @@
 * Object pool (symbol pool)
 * State machine (base game, features, free spins, reels)
-* Scene Management
+* Scene management
 * Skinning system
 * Configuration
 * Components
