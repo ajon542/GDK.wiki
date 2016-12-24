@@ -4,7 +4,7 @@ High Level Tasks
 * Object pool -> symbol pool
 * State machine -> base game, features, free spins, reels
 * Components
-..* Reels Component
-..* HUD Component
+  * Reels Component
+  * HUD Component
 * Model / Data
 * Unit Tests
