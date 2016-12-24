@@ -1,4 +1,4 @@
-Please see the MSDN website for further information regarding coding standards:
+Please see the MSDN website for further information regarding coding standards as these will be followed as closely as possible.
 https://msdn.microsoft.com/en-us/library/ff926074.aspx
 
 ### Errors
