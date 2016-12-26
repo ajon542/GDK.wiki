@@ -2,11 +2,6 @@
 * Scene management
 * Skinning system
 * Configuration
-* Components
-  * Slot Component
-  * Feature Component
-  * Reels Component
-  * HUD Component
 * Model / Data
 * Math and Evaluation
 * Unit Tests
