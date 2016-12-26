@@ -5,4 +5,6 @@
   * [State Machine](https://github.com/ajon542/GDK/wiki/State-Machine)
   * [Math Evaluation](https://github.com/ajon542/GDK/wiki/Math-Evaluation)
   * [Components](https://github.com/ajon542/GDK/wiki/Components)
+  * [Unit Tests](https://github.com/ajon542/GDK/wiki/Unit-Tests)
+  * [Performance Profiling](https://github.com/ajon542/GDK/wiki/Performance-Profiling)
 * [Coding Standards](https://github.com/ajon542/GDK/wiki/Coding-Standards)
