@@ -1,1 +1,1 @@
-Unit Tests
+Each component should contain a suite of unit tests.
