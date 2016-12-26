@@ -1,6 +1,7 @@
 [Home](https://github.com/ajon542/GDK/wiki)
 * [High Level Requirements](https://github.com/ajon542/GDK/wiki/High-Level-Requirements)
 * [Software Design](https://github.com/ajon542/GDK/wiki/Software-Design)
+  * [Configuration](https://github.com/ajon542/GDK/wiki/Configuration)
   * [State Machine](https://github.com/ajon542/GDK/wiki/State-Machine)
   * [Math Evaluation](https://github.com/ajon542/GDK/wiki/Math-Evaluation)
   * [Components](https://github.com/ajon542/GDK/wiki/Components)
