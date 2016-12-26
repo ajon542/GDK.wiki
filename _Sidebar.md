@@ -3,4 +3,5 @@
 * [Software Design](https://github.com/ajon542/GDK/wiki/Software-Design)
   * [State Machine](https://github.com/ajon542/GDK/wiki/State-Machine)
   * [Math Evaluation](https://github.com/ajon542/GDK/wiki/Math-Evaluation)
+  * [Components](https://github.com/ajon542/GDK/wiki/Components)
 * [Coding Standards](https://github.com/ajon542/GDK/wiki/Coding-Standards)
