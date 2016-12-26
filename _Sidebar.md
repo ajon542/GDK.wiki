@@ -2,4 +2,5 @@
 * [High Level Requirements](https://github.com/ajon542/GDK/wiki/High-Level-Requirements)
 * [Software Design](https://github.com/ajon542/GDK/wiki/Software-Design)
   * [State Machine](https://github.com/ajon542/GDK/wiki/State-Machine)
+  * [Math Evaluation](https://github.com/ajon542/GDK/wiki/Math-Evaluation)
 * [Coding Standards](https://github.com/ajon542/GDK/wiki/Coding-Standards)
