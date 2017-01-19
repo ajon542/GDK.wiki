@@ -4,5 +4,5 @@ A large amount of time could be spent attempting to cover all possible math mode
 Simulation
 - Should be able to evaluate the entire paytable
 - Should be able to evaluate the individual evaluators
-- Should be able to run the simulation without any graphics, preferably through editor window
+- Should be able to run the simulation without any graphics, preferably an editor window
 - Should be able to provide statistics at any level with ease
